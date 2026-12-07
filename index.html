@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vedant Chaudhari — 1st Year CSE Portfolio</title>
+  <meta
+    name="description"
+    content="Personal portfolio of Vedant Chaudhari, a 1st-year Computer Science & Engineering undergraduate at DY Patil College of Engineering and Innovation."
+  />
+
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Sticky Glassmorphism Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="nav-logo" aria-label="Vedant Chaudhari Home">
+        <span class="logo-bracket">&lt;</span>Vedant<span class="logo-slash">/</span><span class="logo-bracket">&gt;</span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#learning-journey" class="nav-link">Learning Journey</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch to light mode"
+          title="Toggle light/dark theme"
+        >
+          <!-- Sun icon (shown in dark mode) -->
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <!-- Moon icon (shown in light mode) -->
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="hamburger"
+          id="hamburger-btn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section" id="hero">
+      <div class="hero-glow hero-glow-blue" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-emerald" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="greeting-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Hello, World! 👋</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="text-gradient">Vedant Chaudhari</span> — 1st Year CSE Undergrad.
+          </h1>
+
+          <p class="hero-subtitle">
+            Passionate about problem-solving, software development, and turning coffee into clean code.
+          </p>
+
+          <p class="hero-college">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+            </svg>
+            <span>DY Patil College of Engineering and Innovation</span>
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>View My Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <span>Get In Touch</span>
+            </a>
+          </div>
+
+          <div class="hero-socials" aria-label="Social links">
+            <a
+              href="https://github.com/[your-github-username]"
+              class="social-icon-link"
+              data-placeholder-link="GitHub profile"
+              aria-label="GitHub"
+              title="GitHub: [your-github-username]"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"></path>
+              </svg>
+            </a>
+            <a
+              href="https://linkedin.com/in/[your-linkedin-handle]"
+              class="social-icon-link"
+              data-placeholder-link="LinkedIn profile"
+              aria-label="LinkedIn"
+              title="LinkedIn: [your-linkedin-handle]"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+              </svg>
+            </a>
+            <a
+              href="https://leetcode.com/u/[your-leetcode-username]"
+              class="social-icon-link"
+              data-placeholder-link="LeetCode profile"
+              aria-label="LeetCode"
+              title="LeetCode: [your-leetcode-username]"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m14.5 17.5-5-5 5-5"></path>
+                <path d="M9.5 12.5h9"></path>
+                <path d="M17.5 7.5a7 7 0 1 0 0 10"></path>
+              </svg>
+            </a>
+            <a
+              href="mailto:[vedant.chaudhari@example.com]"
+              class="social-icon-link"
+              data-placeholder-link="Email address"
+              aria-label="Email"
+              title="Email: [vedant.chaudhari@example.com]"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive Terminal / Code Card -->
+        <div class="hero-visual reveal">
+          <div class="code-card">
+            <div class="code-card-header">
+              <div class="window-dots" aria-hidden="true">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+
+              <div class="code-tabs" role="tablist" aria-label="Profile code format">
+                <button
+                  type="button"
+                  class="code-tab active"
+                  role="tab"
+                  aria-selected="true"
+                  data-lang="json"
+                >
+                  profile.json
+                </button>
+                <button
+                  type="button"
+                  class="code-tab"
+                  role="tab"
+                  aria-selected="false"
+                  data-lang="python"
+                >
+                  student.py
+                </button>
+              </div>
+
+              <button
+                type="button"
+                class="copy-code-btn"
+                id="copy-profile-btn"
+                aria-label="Copy profile snippet"
+                title="Copy snippet"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                </svg>
+                <span>Copy</span>
+              </button>
+            </div>
+
+            <div class="code-card-body">
+              <pre class="code-block active" id="code-json"><code><span class="syn-punc">{</span>
+  <span class="syn-key">"name"</span><span class="syn-punc">:</span> <span class="syn-str">"Vedant Chaudhari"</span><span class="syn-punc">,</span>
+  <span class="syn-key">"degree"</span><span class="syn-punc">:</span> <span class="syn-str">"B.E. / B.Tech CSE"</span><span class="syn-punc">,</span>
+  <span class="syn-key">"college"</span><span class="syn-punc">:</span> <span class="syn-str">"DY Patil College of Engineering and Innovation"</span><span class="syn-punc">,</span>
+  <span class="syn-key">"year"</span><span class="syn-punc">:</span> <span class="syn-num">1</span><span class="syn-punc">,</span>
+  <span class="syn-key">"interests"</span><span class="syn-punc">:</span> <span class="syn-punc">[</span>
+    <span class="syn-str">"Systems Programming"</span><span class="syn-punc">,</span>
+    <span class="syn-str">"DSA &amp; Problem Solving"</span><span class="syn-punc">,</span>
+    <span class="syn-str">"Web Development"</span>
+  <span class="syn-punc">],</span>
+  <span class="syn-key">"status"</span><span class="syn-punc">:</span> <span class="syn-status">"Open to Hackathons &amp; Collabs"</span>
+<span class="syn-punc">}</span></code></pre>
+
+              <pre class="code-block" id="code-python" hidden><code><span class="syn-kw">student</span> <span class="syn-punc">=</span> <span class="syn-punc">{</span>
+    <span class="syn-str">"name"</span><span class="syn-punc">:</span> <span class="syn-str">"Vedant Chaudhari"</span><span class="syn-punc">,</span>
+    <span class="syn-str">"degree"</span><span class="syn-punc">:</span> <span class="syn-str">"B.E. / B.Tech CSE"</span><span class="syn-punc">,</span>
+    <span class="syn-str">"college"</span><span class="syn-punc">:</span> <span class="syn-str">"DY Patil College of Engineering and Innovation"</span><span class="syn-punc">,</span>
+    <span class="syn-str">"year"</span><span class="syn-punc">:</span> <span class="syn-num">1</span><span class="syn-punc">,</span>
+    <span class="syn-str">"interests"</span><span class="syn-punc">:</span> <span class="syn-punc">[</span><span class="syn-str">"C/C++"</span><span class="syn-punc">,</span> <span class="syn-str">"DSA"</span><span class="syn-punc">,</span> <span class="syn-str">"Web Dev"</span><span class="syn-punc">],</span>
+    <span class="syn-str">"status"</span><span class="syn-punc">:</span> <span class="syn-status">"Open to Hackathons &amp; Collabs"</span><span class="syn-punc">,</span>
+<span class="syn-punc">}</span>
+
+<span class="syn-fn">print</span><span class="syn-punc">(</span><span class="syn-str">f"Ready to build: </span><span class="syn-punc">{</span><span class="syn-kw">student</span><span class="syn-punc">[</span><span class="syn-str">'status'</span><span class="syn-punc">]}</span><span class="syn-str">"</span><span class="syn-punc">)</span></code></pre>
+            </div>
+
+            <div class="code-card-footer">
+              <div class="terminal-prompt">
+                <span class="prompt-user">vedant@dypcoe</span><span class="prompt-sep">:</span><span class="prompt-path">~/portfolio</span><span class="prompt-char">$</span>
+                <span class="prompt-cmd" id="terminal-output">status --check &rarr; active</span>
+              </div>
+              <button type="button" class="run-snippet-btn" id="run-snippet-btn">
+                &#9654; Run
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">// 01. about_me</span>
+          <h2 class="section-title">Curious Mind, Clean Code</h2>
+          <p class="section-subtitle">
+            Building strong computer science fundamentals from day one.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card surface-card reveal">
+            <p class="about-lead">
+              I'm <strong>Vedant Chaudhari</strong>, a first-year Computer Science &amp; Engineering undergraduate at
+              <strong>DY Patil College of Engineering and Innovation</strong>.
+            </p>
+            <p>
+              I'm deeply curious about how software works under the hood — from how memory is managed in C to how
+              modern browsers render interactive interfaces. Right now, I'm focused on mastering foundational
+              coursework including <strong>Programming in C/Python</strong>, <strong>Data Structures</strong>, and
+              <strong>Discrete Mathematics</strong>.
+            </p>
+            <p>
+              My goal is to bridge classroom theory with hands-on building: writing clean, maintainable code, solving
+              algorithmic challenges daily, and shipping real-world projects that solve everyday problems. [Add a short
+              personal note here about what first sparked your interest in coding or a tech domain you'd love to explore.]
+            </p>
+          </div>
+
+          <div class="about-highlights">
+            <div class="highlight-card surface-card reveal">
+              <span class="highlight-label">Foundational Coursework</span>
+              <ul class="highlight-list">
+                <li>Programming in C &amp; Python</li>
+                <li>Data Structures &amp; Algorithms</li>
+                <li>Discrete Mathematics</li>
+                <li>[Computer Architecture / Digital Logic]</li>
+              </ul>
+            </div>
+
+            <div class="highlight-card surface-card reveal">
+              <span class="highlight-label">Quick Snapshot</span>
+              <div class="snapshot-grid">
+                <div class="snapshot-item">
+                  <span class="snapshot-key">Location</span>
+                  <span class="snapshot-val">[Pune / Talegaon, IN]</span>
+                </div>
+                <div class="snapshot-item">
+                  <span class="snapshot-key">Degree</span>
+                  <span class="snapshot-val">B.E. / B.Tech CSE (2026–2030)</span>
+                </div>
+                <div class="snapshot-item">
+                  <span class="snapshot-key">Focus</span>
+                  <span class="snapshot-val">DSA + Full-Stack Basics</span>
+                </div>
+                <div class="snapshot-item">
+                  <span class="snapshot-key">Availability</span>
+                  <span class="snapshot-val status-emerald">Hackathons &amp; Team Projects</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">// 02. tech_stack</span>
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-subtitle">
+            Languages, tools, and fundamentals I work with and explore every day.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card surface-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">{ }</span>
+              <div>
+                <h3>Languages</h3>
+                <p>Core syntax &amp; problem solving</p>
+              </div>
+            </div>
+            <div class="skill-badges">
+              <span class="tech-badge">C</span>
+              <span class="tech-badge">C++</span>
+              <span class="tech-badge">Python</span>
+              <span class="tech-badge">JavaScript (ES6+)</span>
+              <span class="tech-badge">HTML5</span>
+              <span class="tech-badge">CSS3</span>
+            </div>
+          </article>
+
+          <article class="skill-card surface-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">&gt;_</span>
+              <div>
+                <h3>Tools &amp; Platforms</h3>
+                <p>Workflow &amp; version control</p>
+              </div>
+            </div>
+            <div class="skill-badges">
+              <span class="tech-badge">Git</span>
+              <span class="tech-badge">GitHub</span>
+              <span class="tech-badge">VS Code</span>
+              <span class="tech-badge">Linux Basics</span>
+            </div>
+          </article>
+
+          <article class="skill-card surface-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon skill-icon-emerald" aria-hidden="true">⚡</span>
+              <div>
+                <h3>Currently Exploring</h3>
+                <p>Active learning &amp; growth</p>
+              </div>
+            </div>
+            <div class="skill-badges">
+              <span class="tech-badge tech-badge-emerald">Data Structures &amp; Algorithms (DSA)</span>
+              <span class="tech-badge tech-badge-emerald">React</span>
+              <span class="tech-badge tech-badge-emerald">Web Development</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div class="section-header">
+            <span class="section-tag">// 03. featured_projects</span>
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-subtitle">
+              Hands-on builds turning coursework concepts into working software.
+            </p>
+          </div>
+
+          <div class="project-filters" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="cli">Python / C</button>
+            <button type="button" class="filter-btn" data-filter="algorithms">Algorithms</button>
+            <button type="button" class="filter-btn" data-filter="web">Web UI</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card surface-card reveal" data-category="cli">
+            <div class="project-top">
+              <span class="project-index">01</span>
+              <span class="project-tag">CLI Utility</span>
+            </div>
+            <h3 class="project-title">CLI Task Manager &amp; Expense Tracker</h3>
+            <p class="project-desc">
+              A fast command-line productivity suite built to manage daily study tasks and track student expenses with
+              persistent local file storage, category summaries, and priority sorting.
+            </p>
+            <div class="project-tech">
+              <span class="tech-badge">Python</span>
+              <span class="tech-badge">C</span>
+              <span class="tech-badge">File I/O</span>
+              <span class="tech-badge">CLI</span>
+            </div>
+            <div class="project-links">
+              <button
+                type="button"
+                class="btn btn-sm btn-primary project-demo-btn"
+                data-project="cli-tracker"
+              >
+                Live Demo
+              </button>
+              <a
+                href="https://github.com/[your-github-username]/cli-task-expense-tracker"
+                class="btn btn-sm btn-outline"
+                data-placeholder-link="CLI Task Manager repository"
+              >
+                Source Code
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card surface-card reveal" data-category="algorithms web">
+            <div class="project-top">
+              <span class="project-index">02</span>
+              <span class="project-tag">Interactive Visualization</span>
+            </div>
+            <h3 class="project-title">Interactive Sorting Algorithm Visualizer</h3>
+            <p class="project-desc">
+              A visual learning tool that animates Bubble, Selection, Insertion, and Merge Sort step-by-step with
+              adjustable array size, speed controls, and live comparison counters.
+            </p>
+            <div class="project-tech">
+              <span class="tech-badge">HTML5</span>
+              <span class="tech-badge">CSS3</span>
+              <span class="tech-badge">JavaScript</span>
+              <span class="tech-badge">DSA</span>
+            </div>
+            <div class="project-links">
+              <button
+                type="button"
+                class="btn btn-sm btn-primary project-demo-btn"
+                data-project="sorting-visualizer"
+              >
+                Live Demo
+              </button>
+              <a
+                href="https://github.com/[your-github-username]/sorting-algorithm-visualizer"
+                class="btn btn-sm btn-outline"
+                data-placeholder-link="Sorting Visualizer repository"
+              >
+                Source Code
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card surface-card reveal" data-category="web">
+            <div class="project-top">
+              <span class="project-index">03</span>
+              <span class="project-tag">Web Architecture</span>
+            </div>
+            <h3 class="project-title">Personal Portfolio &amp; Blog Engine</h3>
+            <p class="project-desc">
+              A lightweight, zero-framework portfolio and static notes engine featuring dark/light theming, tag
+              filtering, responsive grid layouts, and instant client-side search.
+            </p>
+            <div class="project-tech">
+              <span class="tech-badge">HTML5</span>
+              <span class="tech-badge">Tailwind / CSS3</span>
+              <span class="tech-badge">JavaScript</span>
+            </div>
+            <div class="project-links">
+              <button
+                type="button"
+                class="btn btn-sm btn-primary project-demo-btn"
+                data-project="portfolio-blog"
+              >
+                Live Demo
+              </button>
+              <a
+                href="https://github.com/[your-github-username]/portfolio-blog-engine"
+                class="btn btn-sm btn-outline"
+                data-placeholder-link="Portfolio & Blog Engine repository"
+              >
+                Source Code
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Milestones Section (Vertical Timeline) -->
+    <section class="section" id="learning-journey">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">// 04. learning_journey</span>
+          <h2 class="section-title">Education &amp; Milestones</h2>
+          <p class="section-subtitle">
+            Academic foundations and first-year engineering milestones.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card surface-card">
+              <div class="timeline-meta">
+                <span class="timeline-date">2026 – 2030</span>
+                <span class="timeline-badge">Undergraduate</span>
+              </div>
+              <h3>B.Tech / B.E. in Computer Science &amp; Engineering</h3>
+              <p class="timeline-org">DY Patil College of Engineering and Innovation</p>
+              <p class="timeline-desc">
+                Pursuing my undergraduate degree in CSE with focus on core programming (C, Python), data structures,
+                discrete mathematics, and collaborative software engineering. [Add current semester / CGPA once
+                available.]
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-marker timeline-marker-emerald" aria-hidden="true"></div>
+            <div class="timeline-card surface-card">
+              <div class="timeline-meta">
+                <span class="timeline-date">2026 – Present</span>
+                <span class="timeline-badge timeline-badge-emerald">Problem Solving</span>
+              </div>
+              <h3>DSA &amp; Competitive Coding Consistency</h3>
+              <p class="timeline-org">LeetCode / Codeforces / HackerRank</p>
+              <p class="timeline-desc">
+                Building algorithmic intuition by solving [100+] problems across arrays, strings, recursion, sorting,
+                and basic data structures. [Update with your exact solved count &amp; streak.]
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card surface-card">
+              <div class="timeline-meta">
+                <span class="timeline-date">[Month 2026]</span>
+                <span class="timeline-badge">Community &amp; Hackathons</span>
+              </div>
+              <h3>[Hackathon Participation &amp; Coding Club Membership]</h3>
+              <p class="timeline-org">[Campus Coding Club / Hackathon Name]</p>
+              <p class="timeline-desc">
+                Collaborated with peers in [Hackathon Name] to prototype a solution in 24 hours, and joined [College
+                Tech Club / GDG / ACM Student Chapter] to attend workshops and peer code reviews.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">// 05. get_in_touch</span>
+          <h2 class="section-title">Let's Connect</h2>
+          <p class="section-subtitle">
+            Always open to hackathon teams, open-source collabs, and learning opportunities.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info surface-card reveal">
+            <h3>Direct Contact &amp; Profiles</h3>
+            <p class="contact-intro">
+              Whether you want to collaborate on a 1st-year project, team up for a hackathon, or just talk tech, feel
+              free to reach out.
+            </p>
+
+            <div class="contact-list">
+              <div class="contact-row">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                </div>
+                <div class="contact-details">
+                  <span class="contact-label">Email</span>
+                  <span class="contact-value" id="contact-email-text">[vedant.chaudhari@example.com]</span>
+                </div>
+                <button type="button" class="copy-email-btn" id="copy-email-btn" title="Copy email address">
+                  Copy
+                </button>
+              </div>
+
+              <a
+                href="https://github.com/[your-github-username]"
+                class="contact-row contact-row-link"
+                data-placeholder-link="GitHub profile"
+              >
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"></path>
+                  </svg>
+                </div>
+                <div class="contact-details">
+                  <span class="contact-label">GitHub</span>
+                  <span class="contact-value">github.com/[your-github-username]</span>
+                </div>
+              </a>
+
+              <a
+                href="https://linkedin.com/in/[your-linkedin-handle]"
+                class="contact-row contact-row-link"
+                data-placeholder-link="LinkedIn profile"
+              >
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+                  </svg>
+                </div>
+                <div class="contact-details">
+                  <span class="contact-label">LinkedIn</span>
+                  <span class="contact-value">linkedin.com/in/[your-linkedin-handle]</span>
+                </div>
+              </a>
+
+              <div class="contact-row">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <div class="contact-details">
+                  <span class="contact-label">Campus</span>
+                  <span class="contact-value">DY Patil College of Engineering and Innovation, [Pune]</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form surface-card reveal" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="contact-name">Name</label>
+              <input
+                type="text"
+                id="contact-name"
+                name="name"
+                placeholder="Your full name"
+                autocomplete="name"
+                required
+              />
+              <span class="field-error" id="error-name" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email">Email</label>
+              <input
+                type="email"
+                id="contact-email"
+                name="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+              />
+              <span class="field-error" id="error-email" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="5"
+                placeholder="Hi Vedant, let's collaborate on..."
+                required
+              ></textarea>
+              <span class="field-error" id="error-message" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-submit">
+              <span>Send Message</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m22 2-7 20-4-9-9-4Z"></path>
+                <path d="M22 2 11 13"></path>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimalist Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        Built with 💻 by <strong>Vedant Chaudhari</strong> &middot; DY Patil College of Engineering and Innovation
+      </p>
+      <a href="#hero" class="back-to-top" aria-label="Back to top">
+        <span>Back to top</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m18 15-6-6-6 6"></path>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Interactive Live Demo Modal -->
+  <div class="modal-backdrop" id="demo-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-card surface-card">
+      <div class="modal-header">
+        <div>
+          <span class="section-tag" id="modal-tag">// live_preview</span>
+          <h3 id="modal-title">Project Demo</h3>
+        </div>
+        <button type="button" class="modal-close" id="modal-close-btn" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-footer">
+        <span class="modal-note">[Placeholder preview — link your deployed project URL when live]</span>
+        <button type="button" class="btn btn-sm btn-outline" id="modal-dismiss-btn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    <span class="toast-dot" aria-hidden="true"></span>
+    <span id="toast-message">Notification</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
